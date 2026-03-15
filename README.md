@@ -58,7 +58,7 @@ A Google Chrome extension for full browser fingerprint spoofing — User-Agent, 
 
 **Preferred option:**  
 
-Go to the extension page on [Google Chrome]().  
+Go to the extension page on [Google Chrome](https://chromewebstore.google.com/detail/lhpckpokjgjcpbdmdfigeohlffkfmnjb?utm_source=item-share-cb).  
 
 
 **Local assembly:**  
