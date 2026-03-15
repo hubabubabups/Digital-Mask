@@ -58,7 +58,7 @@
 
 **Предпочтительный вариант:**
 
-Перейти на страницу расширения в [Google Chrome]().  
+Перейти на страницу расширения в [Google Chrome](https://chromewebstore.google.com/detail/lhpckpokjgjcpbdmdfigeohlffkfmnjb?utm_source=item-share-cb).  
 
 
 **Локальная установка:**  
